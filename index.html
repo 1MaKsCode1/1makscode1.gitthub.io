@@ -2,6 +2,7 @@
 <html>
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Мой сайт</title>
   <style>
     body {
@@ -23,52 +24,57 @@
     img {
       border-radius: 15px;
       margin-top: 20px;
+      max-width: 100%;
+    }
+    .row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
   </style>
 </head>
 <body>
   <h1>привет</h1>
   <p>оценка кота</p>
-  <h2>
-  </h2>
   <ul>
     <li>HTML</li>
     <li>CSS</li>
     <li>JavaScript</li>
   </ul>
- <img src="foto.jpg.webp" alt="Моя картинка">
-<img src="foto.jpg.webp" alt="Моя картинка">
-<button id="btn">Нажато: 0</button>
 
-<script>
-  let count = 0;
-  const btn = document.querySelector('#btn');
+  <div class="row">
+    <img src="foto.jpg.webp" alt="Моя картинка">
+    <div class="buttons">
+      <button id="btn">Нажато: 0</button>
+      <button id="btn2">Покажи сообщение</button>
+    </div>
+  </div>
 
-  btn.addEventListener('click', () => {
-    count = count + 1;
-    btn.textContent = 'Нажато: ' + count;
+  <script>
+    let count = 0;
+    const btn = document.querySelector('#btn');
 
-    if (count >= 5) {
-      btn.style.backgroundColor = 'tomato';
-    }
-  });
-</script>
+    btn.addEventListener('click', () => {
+      count = count + 1;
+      btn.textContent = 'Нажато: ' + count;
+
+      if (count >= 5) {
+        btn.style.backgroundColor = 'tomato';
+      }
+    });
+
+    const btn2 = document.querySelector('#btn2');
+
+    btn2.addEventListener('click', () => {
+      alert('бурмалда 🎉');
+    });
+  </script>
 </body>
 </html>
-<button id="btn2">Покажи сообщение</button>
-const btn2 = document.querySelector('#btn2');
-
-btn2.addEventListener('click', () => {
-  alert('бурмалда 🎉');
-});
-
-
-
-
-
-
-
-
-
-
-  
