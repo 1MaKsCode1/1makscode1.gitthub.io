@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
   <meta charset="UTF-8">
@@ -27,13 +27,48 @@
   </style>
 </head>
 <body>
-  <h1>Привет, я изменил слова</h1>
-  <p>Я учусь делать сайт</p>
-  <h2>Я учусь их делать</h2>
+  <h1>привет</h1>
+  <p>оценка кота</p>
+  <h2>
+  </h2>
   <ul>
     <li>HTML</li>
     <li>CSS</li>
     <li>JavaScript</li>
   </ul>
  <img src="foto.jpg.webp" alt="Моя картинка">
-  <button onclick="alert('милый котокбис')">Нажми на меня</button>
+<img src="foto.jpg.webp" alt="Моя картинка">
+<button id="btn">Нажато: 0</button>
+
+<script>
+  let count = 0;
+  const btn = document.querySelector('#btn');
+
+  btn.addEventListener('click', () => {
+    count = count + 1;
+    btn.textContent = 'Нажато: ' + count;
+
+    if (count >= 5) {
+      btn.style.backgroundColor = 'tomato';
+    }
+  });
+</script>
+</body>
+</html>
+<button id="btn2">Покажи сообщение</button>
+const btn2 = document.querySelector('#btn2');
+
+btn2.addEventListener('click', () => {
+  alert('бурмалда 🎉');
+});
+
+
+
+
+
+
+
+
+
+
+  
